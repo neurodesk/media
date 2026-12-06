@@ -98,4 +98,4 @@ Explore the apps: https://webapps.neurodesk.org/
 
 #Neurodesk #Neuroimaging #OpenScience
 
-*Source: [Neurodesk webapp guide](https://github.com/neurodesk/neurodesk.github.io/blob/main/src/content/docs/getting-started/hosted/webapps.mdx).*
+*Source: [Neurodesk webapp guide](https://github.com/neurodesk/neurodesk.github.io/blob/main/src/content/docs/getting-started/hosted/index.mdx).*
