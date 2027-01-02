@@ -122,7 +122,7 @@ def check_file(path: Path, allowed: set[str], folder: str) -> None:
         )
 
     size = path.stat().st_size
-    exempt = SIZE_EXEMPTIONS.get(str(rel))
+    exempt = SIZE_EXEMPTIONS.get(rel.as_posix())
     if exempt:
         cap, reason = exempt
         if size > cap:
