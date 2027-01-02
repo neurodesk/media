@@ -10,8 +10,9 @@ Confirm you have the right to publish it. Do **not** commit:
 - Figures from an unpublished paper (wait until publication, or the preprint is out).
 - Screenshots containing participant data, real subject IDs, or identifiable scans.
 - Stock imagery, icon sets, or fonts whose licence forbids redistribution. (The logo
-  font, [Scirich](https://github.com/micmas/Scirich-font), is not redistributed here —
-  convert text to paths instead.)
+  font, [Scirich](font/), is redistributed in `font/` under the SIL Open Font License
+  — see [`font/LICENSE.txt`](font/LICENSE.txt) — though SVGs should still convert text
+  to paths so they render without the font installed.)
 - Third-party logos, unless you are illustrating an integration and the vendor's brand
   guidelines allow it.
 
